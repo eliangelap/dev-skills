@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "displayName": "Dev Skills"
+  },
+  "name": "dev-skills-marketplace",
+  "plugins": [
+    {
+      "category": "Development",
+      "name": "dev-skills",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./",
+        "source": "local"
+      }
+    }
+  ]
+}

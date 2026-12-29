@@ -1,0 +1,54 @@
+{
+  "author": {
+    "name": "eliangelap",
+    "url": "https://eliangela.dev.br"
+  },
+  "description": "Reusable skills for software development and engineering.",
+  "homepage": "https://eliangela.dev.br",
+  "interface": {
+    "capabilities": [
+      "Desenvolvimento",
+      "Revisão de código",
+      "Testes",
+      "Arquitetura"
+    ],
+    "category": "Developer Tools",
+    "composerIcon": "./assets/plugin.svg",
+    "defaultPrompt": [
+      "Revise as alterações e identifique riscos de regressão."
+    ],
+    "developerName": "eliangelap",
+    "displayName": "Dev Skills",
+    "logo": "./assets/plugin.svg",
+    "longDescription": "Planeje, implemente, teste e revise aplicações com skills reutilizáveis.",
+    "shortDescription": "Desenvolvimento de software",
+    "websiteURL": "https://eliangela.dev.br"
+  },
+  "name": "dev-skills",
+  "skills": [
+    "./batch-files/",
+    "./code-review-laravel/",
+    "./code-review-nodejs/",
+    "./code-review-php-laravel/",
+    "./code-review-reactjs/",
+    "./codex-prompt-architect/",
+    "./data-analyst/",
+    "./design-patterns/",
+    "./development-effort-estimation/",
+    "./ecosystem-architecture-review/",
+    "./frontend-design/",
+    "./git-commits/",
+    "./github-pr-creation/",
+    "./github-pr-thread-replies/",
+    "./gitlab-mr-creation/",
+    "./gitlab-mr-thread-replies/",
+    "./java-development/",
+    "./jira-stories/",
+    "./nodejs-development/",
+    "./oracle-database-expert/",
+    "./reactjs-development/",
+    "./tls-communication/",
+    "./unit-testing/"
+  ],
+  "version": "1.0.6"
+}

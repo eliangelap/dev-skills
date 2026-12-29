@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revisão de Código React"
+  short_description: "Revise componentes, hooks e interfaces com Ant Design"
+  default_prompt: "Use $code-review-reactjs para revisar este diff de frontend React + Vite + Ant Design."

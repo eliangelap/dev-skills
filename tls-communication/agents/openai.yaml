@@ -1,0 +1,4 @@
+interface:
+  display_name: "TLS e mTLS em Node.js"
+  short_description: "Configure certificados e diagnostique falhas de conexão"
+  default_prompt: "Use $tls-communication para implementar ou diagnosticar uma comunicação TLS."

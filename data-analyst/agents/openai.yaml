@@ -1,0 +1,8 @@
+interface:
+  display_name: "Análise de Dados"
+  short_description: "Defina métricas, escreva consultas SQL e planeje painéis"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "Use $data-analyst to analyze this business data and recommend actions."
+policy:
+  allow_implicit_invocation: true

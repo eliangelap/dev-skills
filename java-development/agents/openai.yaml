@@ -1,0 +1,4 @@
+interface:
+  display_name: "Desenvolvimento Java"
+  short_description: "Crie e teste aplicações com Spring Boot e Hibernate"
+  default_prompt: "Use $java-development para implementar esta demanda em Java com Spring Boot."
