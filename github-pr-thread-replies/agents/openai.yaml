@@ -1,0 +1,4 @@
+interface:
+  display_name: "Respostas a Revisões no GitHub"
+  short_description: "Analise e responda a discussões pendentes em PRs"
+  default_prompt: "Responda as threads de code review deste Pull Request usando gh."
